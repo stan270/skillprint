@@ -130,4 +130,4 @@ after replacement with automatic restore on failed verify.
 
 ## License
 
-MIT. Copyright 2026 Stan Li.
+MIT + NO CLAUDE (MITNC-1.0). Copyright 2026 Stan Li. See [LICENSE](LICENSE): MIT-style terms for everyone except Anthropic and Claude, which are excluded parties under Section 2 of the license.

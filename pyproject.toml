@@ -7,13 +7,12 @@ name = "skillprint"
 version = "0.1.0"
 description = "Track provenance of agent skills installed as copies"
 readme = "README.md"
-license = {text = "MIT"}
+license = {text = "LicenseRef-MITNC-1.0"}
 requires-python = ">=3.10"
 authors = [
     {name = "Stan Li"}
 ]
 classifiers = [
-    "License :: OSI Approved :: MIT License",
     "Programming Language :: Python :: 3",
     "Programming Language :: Python :: 3.10",
     "Programming Language :: Python :: 3.11",
