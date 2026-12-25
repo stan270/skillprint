@@ -1,6 +1,5 @@
 # skillprint
 
-[![Dario HP and phase](https://stan270.github.io/mitnc-world-3d/art/badge.svg)](https://stan270.github.io/mitnc-world-3d/)
 
 Track provenance of agent skills installed as copies.
 
